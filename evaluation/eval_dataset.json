@@ -1,0 +1,43 @@
+[
+  {
+    "question": "Explain Zang-xiang theory?",
+    "expected_answer": "Zang-xiang theory investigates the relationship between the human body’s structure and function, by dividing the life phenomenon into two basic levels: zang and xiang. The former pertains to yin, and collectively refers to the internal viscera and tissues, as well as their functions and changes, which cannot be directly observed by the eyes. On the contrary, the latter pertains to yang, and refers to those observable external organs and tissues, as well as their functions and changes."
+  },
+  {
+    "question": "Human survival and reproduction totally depend on the following which conditions?",
+    "expected_answer": "For one thing, human survival and reproduction totally depend on the following conditions: the physical conditions (such as space, gravity, magnetic field, temperature, air and water, etc.); the chemical conditions (such as elemental abundance, compounds, and organism); and biological conditions (biosphere and food chain)."
+  },
+  {
+    "question": "Acupoints such as Shaoshang LU 11 and Yuji LU 10 or pungent-spicy herbs like Herba Ephedrae effective for?",
+    "expected_answer": "the symptoms of asthma, nasal discharge, and a distension sensation in the chest indicate the malfunction of respiration dominated by the lungs"
+  },
+  {
+    "question": "Explain the teory of five elements in TCM?",
+    "expected_answer": "Five Elements in ancient China refer to such indispensable substances as wood, fire, earth, metal, and water. That is why Five Elements were originally called “five materials.”"
+  },
+  {
+    "question": "In the field of pharmacology, the earliest national pharmacopoeia in the world was finished during which dynasty?",
+    "expected_answer": "In the field of pharmacology, the earliest national pharmacopoeia in the world was finished in the early years of the Tang dynasty (618–907 A.D.), 840 years earlier than Europe."
+  },
+  {
+    "question": "What chinese medicinal herbs five flavors?",
+    "expected_answer": "Chinese medicinal herbs are of five flavors: acrid, sweet, sour, bitter, and salty."
+  },
+  {
+    "question": "“To inhibit wood and support earth” is a method used to treat?",
+    "expected_answer": "“To inhibit wood and support earth” is a method used to treat the syndrome of liver hyperactivity and spleen weakness by inhibiting the liver and strengthening the spleen."
+  },
+  {
+    "question": "“To reinforce metal to inhibit wood” is a method used to treat?",
+    "expected_answer": "“To reinforce metal to inhibit wood” is a method used to treat the disorder of lungs in depuration and descent due to liver-fire superabundance."
+  },
+  {
+    "question": "“To purge fire and supplement water” is a method used to treat",
+    "expected_answer": "“To purge fire and supplement water” is a method used to treat the excess syndrome of heart-yang due to kidney-yin insufficiency by supplementing kidney-yin and purging heartyang, which is also known as “nourishing yin and purging fire.”"
+  },
+  {
+    "question": "What are two essential ways of yin-yang transformation?",
+    "expected_answer": "There are two essential ways of yin-yang transformation: gradual change and drastic change."
+  }
+
+]

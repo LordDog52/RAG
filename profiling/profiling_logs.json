@@ -1,0 +1,402 @@
+[
+    {
+        "Config": "A",
+        "Top-k": 1,
+        "DB Connect Time": 0.18524079799681203,
+        "Embedding Time": 1.3028028859989718,
+        "Vector Search Time": 0.06249494299845537,
+        "Response Generation Time": 61.70577550899907
+    },
+    {
+        "Config": "A",
+        "Top-k": 1,
+        "DB Connect Time": 0.05572483900323277,
+        "Embedding Time": 1.0096374999993714,
+        "Vector Search Time": 0.030251504998886958,
+        "Response Generation Time": 41.7178525240015
+    },
+    {
+        "Config": "A",
+        "Top-k": 1,
+        "DB Connect Time": 0.03900147000240395,
+        "Embedding Time": 1.2957927570023458,
+        "Vector Search Time": 0.024569248998886906,
+        "Response Generation Time": 27.869534867000766
+    },
+    {
+        "Config": "A",
+        "Top-k": 1,
+        "DB Connect Time": 0.037328870996134356,
+        "Embedding Time": 1.0935218419981538,
+        "Vector Search Time": 0.020839188000536524,
+        "Response Generation Time": 45.9425323989999
+    },
+    {
+        "Config": "A",
+        "Top-k": 1,
+        "DB Connect Time": 0.05658579199371161,
+        "Embedding Time": 1.162212188995909,
+        "Vector Search Time": 0.12614140199730173,
+        "Response Generation Time": 79.61505971400038
+    },
+    {
+        "Config": "A",
+        "Top-k": 1,
+        "DB Connect Time": 0.04235332000098424,
+        "Embedding Time": 1.0987780209979974,
+        "Vector Search Time": 0.019952820999606047,
+        "Response Generation Time": 33.22241480899538
+    },
+    {
+        "Config": "A",
+        "Top-k": 1,
+        "DB Connect Time": 0.046716508993995376,
+        "Embedding Time": 0.6873751940001966,
+        "Vector Search Time": 0.016172529001778457,
+        "Response Generation Time": 20.045423590003338
+    },
+    {
+        "Config": "A",
+        "Top-k": 1,
+        "DB Connect Time": 0.052386062998266425,
+        "Embedding Time": 0.6774038709991146,
+        "Vector Search Time": 0.01698632199986605,
+        "Response Generation Time": 30.397607680002693
+    },
+    {
+        "Config": "A",
+        "Top-k": 1,
+        "DB Connect Time": 0.04883309699653182,
+        "Embedding Time": 0.7104042700011632,
+        "Vector Search Time": 0.016194702999200672,
+        "Response Generation Time": 46.8129839050016
+    },
+    {
+        "Config": "A",
+        "Top-k": 1,
+        "DB Connect Time": 0.07665181400079746,
+        "Embedding Time": 0.667063662003784,
+        "Vector Search Time": 0.01633824099553749,
+        "Response Generation Time": 23.542682201004936
+    },
+    {
+        "Config": "B",
+        "Top-k": 2,
+        "DB Connect Time": 0.11993878900102573,
+        "Embedding Time": 1.0605468200010364,
+        "Vector Search Time": 0.04813530999672366,
+        "Response Generation Time": 57.90538054500212
+    },
+    {
+        "Config": "B",
+        "Top-k": 2,
+        "DB Connect Time": 0.11136849799368065,
+        "Embedding Time": 1.0905750719975913,
+        "Vector Search Time": 0.06494800100335851,
+        "Response Generation Time": 27.179501332000655
+    },
+    {
+        "Config": "B",
+        "Top-k": 2,
+        "DB Connect Time": 0.08828642199659953,
+        "Embedding Time": 0.740064297002391,
+        "Vector Search Time": 0.022214762000658084,
+        "Response Generation Time": 34.017788513003325
+    },
+    {
+        "Config": "B",
+        "Top-k": 2,
+        "DB Connect Time": 0.041671287995995954,
+        "Embedding Time": 1.0874312379964977,
+        "Vector Search Time": 0.02737366600194946,
+        "Response Generation Time": 46.712942407997616
+    },
+    {
+        "Config": "B",
+        "Top-k": 2,
+        "DB Connect Time": 0.049552272001164965,
+        "Embedding Time": 1.0478149009941262,
+        "Vector Search Time": 0.017057240002031904,
+        "Response Generation Time": 107.04682563600363
+    },
+    {
+        "Config": "B",
+        "Top-k": 2,
+        "DB Connect Time": 0.05144513199775247,
+        "Embedding Time": 0.6782284989967593,
+        "Vector Search Time": 0.01582580899412278,
+        "Response Generation Time": 25.376199215999804
+    },
+    {
+        "Config": "B",
+        "Top-k": 2,
+        "DB Connect Time": 0.04218263100483455,
+        "Embedding Time": 0.6529069329990307,
+        "Vector Search Time": 0.021920003004197497,
+        "Response Generation Time": 33.870776961994125
+    },
+    {
+        "Config": "B",
+        "Top-k": 2,
+        "DB Connect Time": 0.036445060999540146,
+        "Embedding Time": 0.6758321590023115,
+        "Vector Search Time": 0.01556849400367355,
+        "Response Generation Time": 21.635043259004306
+    },
+    {
+        "Config": "B",
+        "Top-k": 2,
+        "DB Connect Time": 0.03371543300454505,
+        "Embedding Time": 0.7152066480048234,
+        "Vector Search Time": 0.01658297200629022,
+        "Response Generation Time": 36.70819138499792
+    },
+    {
+        "Config": "B",
+        "Top-k": 2,
+        "DB Connect Time": 0.05815359699772671,
+        "Embedding Time": 0.9784644800020033,
+        "Vector Search Time": 0.019865829999616835,
+        "Response Generation Time": 23.890207559001283
+    },
+    {
+        "Config": "C",
+        "Top-k": 3,
+        "DB Connect Time": 0.14168511599564226,
+        "Embedding Time": 0.7061092529984307,
+        "Vector Search Time": 0.054104639995784964,
+        "Response Generation Time": 60.32215722199908
+    },
+    {
+        "Config": "C",
+        "Top-k": 3,
+        "DB Connect Time": 0.03900825399614405,
+        "Embedding Time": 0.6756695459989714,
+        "Vector Search Time": 0.017895586002850905,
+        "Response Generation Time": 30.551744296004472
+    },
+    {
+        "Config": "C",
+        "Top-k": 3,
+        "DB Connect Time": 0.04091781100578373,
+        "Embedding Time": 0.6531926960014971,
+        "Vector Search Time": 0.01912978800100973,
+        "Response Generation Time": 34.46739803499804
+    },
+    {
+        "Config": "C",
+        "Top-k": 3,
+        "DB Connect Time": 0.04091948300629156,
+        "Embedding Time": 0.6813522899974487,
+        "Vector Search Time": 0.019197901005099993,
+        "Response Generation Time": 67.36539336600254
+    },
+    {
+        "Config": "C",
+        "Top-k": 3,
+        "DB Connect Time": 0.036469013000896666,
+        "Embedding Time": 0.6988275390031049,
+        "Vector Search Time": 0.015656668998417445,
+        "Response Generation Time": 45.34566169200116
+    },
+    {
+        "Config": "C",
+        "Top-k": 3,
+        "DB Connect Time": 0.04108487100165803,
+        "Embedding Time": 0.6529978010003106,
+        "Vector Search Time": 0.01793677900423063,
+        "Response Generation Time": 50.27212954300194
+    },
+    {
+        "Config": "C",
+        "Top-k": 3,
+        "DB Connect Time": 0.038463867000245955,
+        "Embedding Time": 0.6604852140008006,
+        "Vector Search Time": 0.01663934899988817,
+        "Response Generation Time": 42.72082645200135
+    },
+    {
+        "Config": "C",
+        "Top-k": 3,
+        "DB Connect Time": 0.03870047700183932,
+        "Embedding Time": 0.6489595389939495,
+        "Vector Search Time": 0.01720679400023073,
+        "Response Generation Time": 41.611811438000586
+    },
+    {
+        "Config": "C",
+        "Top-k": 3,
+        "DB Connect Time": 0.033755796001059934,
+        "Embedding Time": 0.6903406740020728,
+        "Vector Search Time": 0.02003031400090549,
+        "Response Generation Time": 53.45667293099541
+    },
+    {
+        "Config": "C",
+        "Top-k": 3,
+        "DB Connect Time": 0.06373916499433108,
+        "Embedding Time": 0.672095325004193,
+        "Vector Search Time": 0.015509239994571544,
+        "Response Generation Time": 38.544119493002654
+    },
+    {
+        "Config": "D",
+        "Top-k": 4,
+        "DB Connect Time": 0.11152715099888155,
+        "Embedding Time": 0.6926763669980573,
+        "Vector Search Time": 0.045475753002392594,
+        "Response Generation Time": 80.09944346900011
+    },
+    {
+        "Config": "D",
+        "Top-k": 4,
+        "DB Connect Time": 0.0677112510020379,
+        "Embedding Time": 0.6699256030042307,
+        "Vector Search Time": 0.03094716499617789,
+        "Response Generation Time": 35.354164153002785
+    },
+    {
+        "Config": "D",
+        "Top-k": 4,
+        "DB Connect Time": 0.07022353300271789,
+        "Embedding Time": 0.6870373969941284,
+        "Vector Search Time": 0.05183595400012564,
+        "Response Generation Time": 45.93971718299872
+    },
+    {
+        "Config": "D",
+        "Top-k": 4,
+        "DB Connect Time": 0.03628371400554897,
+        "Embedding Time": 0.6814772150028148,
+        "Vector Search Time": 0.016862137999851257,
+        "Response Generation Time": 63.51354152199929
+    },
+    {
+        "Config": "D",
+        "Top-k": 4,
+        "DB Connect Time": 0.05882904600002803,
+        "Embedding Time": 0.8666277720039943,
+        "Vector Search Time": 0.03157090000604512,
+        "Response Generation Time": 39.84219463100453
+    },
+    {
+        "Config": "D",
+        "Top-k": 4,
+        "DB Connect Time": 0.04111395399377216,
+        "Embedding Time": 0.6956855419994099,
+        "Vector Search Time": 0.03785543300182326,
+        "Response Generation Time": 46.64891608900507
+    },
+    {
+        "Config": "D",
+        "Top-k": 4,
+        "DB Connect Time": 0.0385201459939708,
+        "Embedding Time": 0.6643383019982139,
+        "Vector Search Time": 0.023910097006591968,
+        "Response Generation Time": 52.720802714000456
+    },
+    {
+        "Config": "D",
+        "Top-k": 4,
+        "DB Connect Time": 0.035170026996638626,
+        "Embedding Time": 0.769645237000077,
+        "Vector Search Time": 0.0647700179979438,
+        "Response Generation Time": 41.50658401600231
+    },
+    {
+        "Config": "D",
+        "Top-k": 4,
+        "DB Connect Time": 0.03738490799878491,
+        "Embedding Time": 1.1061662970023463,
+        "Vector Search Time": 0.018185565997555386,
+        "Response Generation Time": 61.626385429997754
+    },
+    {
+        "Config": "D",
+        "Top-k": 4,
+        "DB Connect Time": 0.04062210599659011,
+        "Embedding Time": 1.2261623710001004,
+        "Vector Search Time": 0.022206858004210517,
+        "Response Generation Time": 45.18117551999603
+    },
+    {
+        "Config": "E",
+        "Top-k": 5,
+        "DB Connect Time": 0.10646800199901918,
+        "Embedding Time": 0.8974367049959255,
+        "Vector Search Time": 0.057994791997771244,
+        "Response Generation Time": 65.1301006260037
+    },
+    {
+        "Config": "E",
+        "Top-k": 5,
+        "DB Connect Time": 0.08255679500143742,
+        "Embedding Time": 1.12546254699555,
+        "Vector Search Time": 0.0508268589983345,
+        "Response Generation Time": 44.11590415099636
+    },
+    {
+        "Config": "E",
+        "Top-k": 5,
+        "DB Connect Time": 0.040279187000123784,
+        "Embedding Time": 1.138946429004136,
+        "Vector Search Time": 0.021685177001927514,
+        "Response Generation Time": 47.68483854099759
+    },
+    {
+        "Config": "E",
+        "Top-k": 5,
+        "DB Connect Time": 0.05326089099980891,
+        "Embedding Time": 1.2738594359980198,
+        "Vector Search Time": 0.04141927100135945,
+        "Response Generation Time": 105.49966752299952
+    },
+    {
+        "Config": "E",
+        "Top-k": 5,
+        "DB Connect Time": 0.12181914399843663,
+        "Embedding Time": 2.6079302419966552,
+        "Vector Search Time": 0.0800883400006569,
+        "Response Generation Time": 51.82206620099896
+    },
+    {
+        "Config": "E",
+        "Top-k": 5,
+        "DB Connect Time": 0.14073216399992816,
+        "Embedding Time": 2.3234789069974795,
+        "Vector Search Time": 0.08494322800106602,
+        "Response Generation Time": 46.638037012002314
+    },
+    {
+        "Config": "E",
+        "Top-k": 5,
+        "DB Connect Time": 0.15061327099829214,
+        "Embedding Time": 0.8794590079996851,
+        "Vector Search Time": 0.020433049998246133,
+        "Response Generation Time": 46.66460405899852
+    },
+    {
+        "Config": "E",
+        "Top-k": 5,
+        "DB Connect Time": 0.05317319300229428,
+        "Embedding Time": 0.8782927920037764,
+        "Vector Search Time": 0.02247005199751584,
+        "Response Generation Time": 46.84647359099472
+    },
+    {
+        "Config": "E",
+        "Top-k": 5,
+        "DB Connect Time": 0.04402823500277009,
+        "Embedding Time": 1.1015184930001851,
+        "Vector Search Time": 0.021316315003787167,
+        "Response Generation Time": 64.43710530800308
+    },
+    {
+        "Config": "E",
+        "Top-k": 5,
+        "DB Connect Time": 0.05747843199787894,
+        "Embedding Time": 0.9583739459994831,
+        "Vector Search Time": 0.030345346000103746,
+        "Response Generation Time": 44.84276955099631
+    }
+]

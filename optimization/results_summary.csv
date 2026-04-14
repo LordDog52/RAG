@@ -1,0 +1,6 @@
+Config,Chunk size,Overlap,Top-k,Retrieval Success Rate,Average LLM Score (1-5)
+A,198.5,0,1,100.0%,3.1
+B,203.55,0,2,100.0%,3.2
+C,202.1,0,3,100.0%,3.0
+D,204.725,0,4,100.0%,3.0
+E,205.18,0,5,100.0%,3.0
